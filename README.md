@@ -20,9 +20,9 @@ It demonstrates practical use of the **stack data structure** to handle mathemat
 ---
 
 ## ⚙️ How to Compile & Run
-``bash
-g++ calculator.cpp -o calculator
-./calculator``
+bash
+``g++ calculator.cpp -o calculator``
+``./calculator``
 
 ---
 
